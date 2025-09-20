@@ -6,6 +6,25 @@
 html {
   scroll-behavior: smooth;
 }
+/* Add these page transition styles */
+.page-transition {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.page-transition.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* View Transition API support */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.4s;
+  animation-timing-function: ease-in-out;
+}
+
 
 body {
   

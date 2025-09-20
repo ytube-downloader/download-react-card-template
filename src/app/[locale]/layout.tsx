@@ -12,6 +12,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import { ThemeProvider } from "next-themes";
 import Head from "next/head";
 import Script from "next/script";
+import PageTransition from "../_client/components/PageTransition";
 
 
 export const metadata: Metadata = {
@@ -38,10 +39,11 @@ const Layout = async({ children, params }: LayoutProps) => {
   return (
       <html suppressHydrationWarning lang={locale}>
         <Script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.9/iframeResizer.min.js"></Script>
-        <body className={`${ inter_sans } font-inter bg-body dark:bg-dark_body`}>
+        <body className={`${inter_sans} font-inter bg-body dark:bg-dark_body page-transition fade-in`}>
           <ThemeProvider attribute="class">
             <NextIntlClientProvider messages={messages}>
               <Header />
+              <PageTransition />
               {children}
               <ToastContainer autoClose={3000} />
               <Footer />
