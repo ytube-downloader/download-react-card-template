@@ -4,6 +4,10 @@ Welcome to this project! This guide will walk you through the steps to set up th
 
 ---
 
+## Screenshot
+
+![React Card Template](./public/React-Card-Template.png)
+
 ## Prerequisites
 
 Before setting up the project, make sure you have the following tools installed:
